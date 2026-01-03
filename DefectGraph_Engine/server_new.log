@@ -1,0 +1,21 @@
+INFO:     Will watch for changes in these directories: ['C:\\Users\\santo\\OneDrive\\Desktop\\thub\\DefectGraph_Engine']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [25012] using WatchFiles
+INFO:     Started server process [29464]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app\main.py'. Reloading...
+ INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [29464]
+[OK] CyberBrain: Connected to Local GPU (Ollama: llama3.1:8b)
+INFO:     Started server process [13628]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'run.py'. Reloading...
+ INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [13628]
+[OK] CyberBrain: Connected to Local GPU (Ollama: llama3.1:8b)

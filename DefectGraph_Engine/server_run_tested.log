@@ -1,0 +1,36 @@
+INFO:     Started server process [24740]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+C:\Users\santo\AppData\Roaming\Python\Python313\site-packages\networkx\readwrite\json_graph\node_link.py:142: FutureWarning: 
+The default value will be `edges="edges" in NetworkX 3.6.
+
+To make this warning go away, explicitly set the edges kwarg, e.g.:
+
+  nx.node_link_data(G, edges="links") to preserve current behavior, or
+  nx.node_link_data(G, edges="edges") for forward compatibility.
+  warnings.warn(
+[OK] CyberBrain: Connected to Local GPU (Ollama: llama3.1:8b)
+[AI] Analyzing: Security Risk: Clickjacking Vulnerability (Missing X-Frame-Options)
+[SUGGESTION] AI Suggestion: To fix the "Clickjacking Vulnerability" due to a missing `X-Frame-Options` header, I would add the following line of code in the server configuration:
+
+```http
+Header set X-Frame-Options "SAMEORIGIN"
+```
+
+This sets the `X-Frame-Options` header to `"SAMEORIGIN"` for all responses from the server. This directive tells browsers that your website should only be framed if the frame is part of the same origin (domain), thus preventing clickjacking attacks.
+[AI] Analyzing: Security Risk: HSTS Missing (Missing Strict-Transport-Security)
+[SUGGESTION] AI Suggestion: To fix the "HSTS Missing" error, I would add the following line to the website's HTTP response headers:
+```
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+```
+This header tells browsers to always communicate with the site using HTTPS and ensures that any subsequent requests are made over a secure connection.
+INFO:     127.0.0.1:13470 - "POST /scan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53839 - "OPTIONS /scan HTTP/1.1" 200 OK
+[AI] Analyzing: Security Risk: Clickjacking Vulnerability (Missing X-Frame-Options)
+[SUGGESTION] AI Suggestion: To fix the Clickjacking Vulnerability, I would update the server configuration to include the following HTTP header:
+
+`Header set X-Frame-Options "SAMEORIGIN"`
+
+This will instruct modern browsers to only allow content from the same origin (domain) to be loaded within an iframe, thereby preventing clickjacking attacks.
+INFO:     127.0.0.1:53839 - "POST /scan HTTP/1.1" 200 OK

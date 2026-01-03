@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+playwright
+networkx
+pydantic
+python-dotenv
+google-generativeai
+ollama
